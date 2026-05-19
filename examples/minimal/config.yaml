@@ -1,0 +1,27 @@
+# examples/minimal/config.yaml — minimal workflow-plugin-audit-chain example.
+# Demonstrates appending a hash-chained audit log entry.
+# No live credentials required; opentimestamps anchoring is disabled here.
+
+modules:
+    - name: audit-ledger
+      type: audit.ledger
+      config:
+        name: example-ledger
+        description: "Minimal audit ledger for local testing"
+        anchor_providers: []
+
+pipelines:
+    audit-example:
+        trigger:
+            type: http
+            config:
+                path: /audit/append
+                method: POST
+        steps:
+            - name: record_event
+              type: step.audit.append
+              config:
+                ledger: example-ledger
+                event_type: example.event
+                payload: '{"msg":"hello audit chain"}'
+                actor: example-pipeline

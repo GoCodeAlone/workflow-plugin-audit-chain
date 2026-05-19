@@ -4,6 +4,13 @@ All notable changes to `workflow-plugin-audit-chain` are documented in this
 file. The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and the project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- Verified banner in README — plugin confirmed used in production at buymywishlist.
+- CONTRIBUTING.md with local dev instructions and PR checklist.
+- `examples/minimal/config.yaml` — runnable `step.audit.append` example without live credentials.
+
 ## [0.2.3] - 2026-05-13
 
 ### Fixed
