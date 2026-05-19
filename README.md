@@ -1,5 +1,7 @@
 # workflow-plugin-audit-chain
 
+> ✅ **Verified** — used in production at **buymywishlist**. This plugin has been validated end-to-end in a merged main-branch wfctl.yaml of an active GoCodeAlone project.
+
 A [GoCodeAlone/workflow](https://github.com/GoCodeAlone/workflow) external plugin providing **tamper-evident hash-chained audit logging** with periodic Merkle root anchoring to external trust providers (OpenTimestamps/Bitcoin, git, Sigstore, Ethereum, AWS QLDB).
 
 Each audit log entry is hash-chained to the previous one. Any post-hoc tampering breaks the chain and is detectable via `step.audit.verify`. Daily Merkle roots are anchored externally so integrity guarantees survive even a compromised database.
