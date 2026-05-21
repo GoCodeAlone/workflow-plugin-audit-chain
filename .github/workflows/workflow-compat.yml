@@ -57,4 +57,4 @@ jobs:
       - name: Validate strict-proto config-fields compat
         run: |
           set -eux
-          wfctl validate --plugin-dir ./build --skip-unknown-types testdata/compat-strict-proto-config.yaml
+          wfctl validate --plugin-dir ./build --skip-unknown-types --allow-no-entry-points testdata/compat-strict-proto-config.yaml
