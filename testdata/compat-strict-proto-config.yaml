@@ -10,7 +10,6 @@
 # to int64 internally and treats proof_data as opaque raw bytes.
 
 name: audit-chain-strict-proto-config-compat
-allow_no_entry_points: true
 
 modules:
   - name: bmw-financial
