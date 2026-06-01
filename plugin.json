@@ -1,6 +1,6 @@
 {
     "name": "workflow-plugin-audit-chain",
-    "version": "0.2.3",
+    "version": "0.0.0",
     "description": "Tamper-evident hash-chained audit logging with periodic Merkle root anchoring (OpenTimestamps/Bitcoin, git, Sigstore)",
     "author": "GoCodeAlone",
     "license": "MIT",
