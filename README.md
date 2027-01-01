@@ -77,6 +77,18 @@ GOWORK=off go test ./... -v -race -count=1
 make proto-gen   # regenerate gen/audit.pb.go from proto/audit.proto
 ```
 
+### PostgreSQL compatibility
+
+Builds require Go 1.27.2 or newer (the minimum of the Workflow SDK).
+The plugin requires PostgreSQL 15 or newer with its current pgx driver.
+The integration tests continue to exercise PostgreSQL 16. PostgreSQL URI
+query options use libpq-style percent decoding: a literal plus remains a
+plus, and spaces should be encoded as %20. Existing TLS and authentication
+options continue to be supplied by the caller's DSN. The updated driver
+also verifies the server host name for verify-ca TLS when no root
+certificate is configured; verify-ca with a configured root certificate
+retains its previous semantics.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
